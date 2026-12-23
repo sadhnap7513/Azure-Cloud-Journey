@@ -1,0 +1,29 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Secrets and credentials: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*.publishsettings
+*.PublishSettings
+credentials.json
+secrets.json
+local.settings.json
+.azure/
+
+# Logs and temporary files
+*.log
+*.tmp
