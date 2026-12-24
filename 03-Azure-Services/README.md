@@ -6,7 +6,7 @@ One notes file per service.
 
 | Area | Service | Notes | Status |
 | --- | --- | --- | --- |
-| Compute | Azure Virtual Machines | [Starter file](azure-virtual-machines.md) | 🔲 Not started |
+| Compute | Azure Virtual Machines | [Notes](azure-virtual-machines.md) | 🔄 In progress |
 | Compute | Azure App Service | _To be added_ | 🔲 Not started |
 | Compute | Azure Functions | _To be added_ | 🔲 Not started |
 | Storage | Azure Blob Storage | _To be added_ | 🔲 Not started |

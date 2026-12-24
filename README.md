@@ -2,7 +2,7 @@
 
 My personal record of learning Microsoft Azure, from cloud basics to hands-on projects.
 
-> **Current status:** Just getting started. Files currently contain templates and placeholders. I will fill them in as I study and complete each lab.
+> **Current status:** Studying cloud and Azure fundamentals. No labs completed yet. Files marked "Not started" are still templates.
 
 ## Learning objectives
 
@@ -70,13 +70,19 @@ These are the areas this repository is planned to cover.
 
 | Section | Status | Last updated |
 | --- | --- | --- |
-| Cloud Fundamentals | 🔲 Not started | - |
-| Azure Fundamentals | 🔲 Not started | - |
-| Azure Services | 🔲 Not started | - |
+| Cloud Fundamentals | 🔄 In progress | 2026-12-24 |
+| Azure Fundamentals | 🔄 In progress | 2026-12-24 |
+| Azure Services | 🔄 In progress | 2026-12-24 |
 | Azure Practicals | 🔲 Not started | - |
 | Azure CLI | 🔲 Not started | - |
 | Mini Projects | 🔲 Not started | - |
 | Interview Preparation | 🔲 Not started | - |
+
+### Courses
+
+| Course | Progress |
+| --- | --- |
+| [AZ-900 Azure Fundamentals Full Course](https://www.youtube.com/watch?v=-pX5PjIYTJs) by Tech Tutorials with Piyush | Watched to 40:00 of 2:32:51 |
 
 ## Useful resources
 
