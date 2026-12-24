@@ -1,36 +1,38 @@
 # What is cloud computing?
 
-> **Status:** 🔲 Not started
-> **Date studied:** YYYY-MM-DD
+> **Status:** 🔄 In progress (video section watched, my own takeaways still to add)
+> **Source:** [AZ-900 Azure Fundamentals Full Course](https://www.youtube.com/watch?v=-pX5PjIYTJs&t=0s) by Tech Tutorials with Piyush, 00:00 to 05:00
+> **Notes added:** 2026-12-24, drafted with Claude's help from the video
 
 ## Concept
 
-_[Name the concept and define it in one or two sentences.]_
+Cloud computing means using computing resources, such as servers and storage, over the internet instead of buying and running them yourself.
 
 ## Simple explanation
 
-_[Explain it in your own words, as if to a friend who is new to cloud.]_
+It is renting instead of buying. If you need space for files, you rent online storage rather than buying a hard drive.
 
 ## Important points
 
-- _[Point 1]_
-- _[Point 2]_
-- _[Point 3]_
+| Cost type | Meaning | Examples |
+| --- | --- | --- |
+| **CapEx** (capital expenditure) | Paid upfront | Servers, office space, furniture |
+| **OpEx** (operational expenditure) | Paid regularly | Electricity, rent, salaries, maintenance |
+
+- Growing with your own hardware needs a lot of upfront money.
+- Cloud moves much of that cost from CapEx to OpEx.
+- Goals of a good system include scalability, high availability, fault tolerance, security and performance.
 
 ## Real-world applications
 
-- _[Where or why would someone use this?]_
-
-## Commands (if applicable)
-
-```bash
-# [Add the commands you used. Delete this section if there are none.]
-```
+- A small company can grow without buying servers first.
+- Files can be stored in a service such as Azure Storage and reached from anywhere.
 
 ## What I learned
 
-_[What was new, surprising or confusing?]_
+_[To be written in my own words.]_
 
 ## References
 
-- _[Page title](https://example.com)_
+- [Course video, from 00:00](https://www.youtube.com/watch?v=-pX5PjIYTJs&t=0s)
+- [What is cloud computing? (Microsoft Azure)](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing)
